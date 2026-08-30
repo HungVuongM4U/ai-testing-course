@@ -597,5 +597,4 @@
 ## 6. Ghi chú thực thi
 
 - Các case đánh dấu *"cần xác nhận với dev"* (TC_LOGIN_013, _014, _027) có thể fail trên hệ thống demo — ghi nhận kết quả thực tế vào cột Actual Result, không tính là bug cho tới khi làm rõ với dev (xem mục 8 của SRS).
-- Sau mỗi lần chạy nhóm test negative, nên xoá thông báo lỗi bằng cách tải lại trang sạch trước case tiếp theo.
 - Bộ smoke tối thiểu trước mỗi lần release: TC_LOGIN_001, _010, _020, _022, _023, _050, _052.
